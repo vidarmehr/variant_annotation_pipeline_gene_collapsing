@@ -43,5 +43,7 @@ To build the coverage table:
 No data is included. All of Us data must be handled under the program's data use policies.
 
 
-## Create a collapsing model (ptv, UR, URmtr, ptvraredmg, flexdmg, flexnonsynmtr, raredmg, raredmgmtr, rec, syn) and anc (eur, afr, amr, eas, sas)
-python model.py --ancestry anc
+## Create a collapsing model 
+
+For each model (ptv, UR, URmtr, ptvraredmg, flexdmg, flexnonsynmtr, raredmg, raredmgmtr, rec, syn) and ancestry (eur, afr, amr, eas, sas)
+python model.py --ancestry ancestry
