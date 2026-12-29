@@ -1,0 +1,8 @@
+# Copy to config.yaml and edit. Paths below data_dir are relative to it.
+data_dir: ~/Documents/AllOfUs_v9
+ccds_transcripts: ccds_transcript.txt
+effect_ranking: Added New Variant Effect Ranking.txt
+gnomad: gnomad_v4/parsed_gnomad_v4_exomes_chr{chrom}.tsv.gz
+gnomad_coverage: gnomad.coverage.chrom.pos.over10.tsv.gz
+revel: MTR_REVEL_Original/revel_with_transcript_ids.csv
+mtr: MTR_REVEL_Original/mtrflatfiles_hg38/mtrflatfile_ens75_hg38_chr{chrom}.txt
