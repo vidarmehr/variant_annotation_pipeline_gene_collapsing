@@ -20,8 +20,8 @@ Filters and annotates All of Us (v9) variants, per ancestry group and chromosome
 
 ## Run
 
-    python run_pipeline.py --ancestry sas
-    python run_pipeline.py --ancestry eas --chroms 19 20 21 22 X
+    python run_pipeline.py --ancestry eur
+    python run_pipeline.py --ancestry amr --chroms 19 20 21 22 X
     python run_pipeline.py --ancestry afr --chroms 10 --gene TRIM8 --input-dir DIR --output-dir DIR
 
 Only the final table is written unless you pass `--keep-intermediates`.
@@ -41,3 +41,7 @@ To build the coverage table:
 ## Data
 
 No data is included. All of Us data must be handled under the program's data use policies.
+
+
+## Create PTV model
+python ptv.py --ancestry eur
